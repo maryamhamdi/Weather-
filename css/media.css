@@ -1,0 +1,73 @@
+@media screen and (max-width: 600px){
+    .logo{
+        font-size: 22px;
+    }
+    .sun{
+        top: 95px;
+        right: 30px;
+    }
+    .stars{
+        left: -33px;
+        top: 300px;
+    }
+    .star1{
+        top: 20px !important;
+        left: 50px !important;
+    }
+    .star2{
+        top: 215px !important;
+        left: 160px !important;
+    }
+    .star3{
+        top: 20px !important;
+        left: 300px !important;
+    }
+    .star4{
+        top: 120px !important;
+        left: 355px !important;
+    }
+    .star2{
+        top: 50px !important;
+        left: 310px !important;
+    }
+    .moon{
+        top: 100px;
+        right: 15px;
+    }
+    .cloud{
+        top: 600px;
+    }
+    .cloud1{
+        top: 390px !important;
+    }
+}
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+     flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 40px;
+        background: rgba(0,0,0,0.6);
+        padding: 15px;
+        border-radius: 12px;
+        animation: fadeIn 0.5s ease;
+      }
+      .nav-links.active {
+        display: flex;
+      }
+      .burger {
+        display: flex;
+      }
+    }
+@media(max-width: 768px){
+  .weather-card {
+    width: 45%;
+    margin-bottom: 20px;
+  }
+}
+@media(max-width: 480px){
+  .weather-card {
+    width: 90%;
+  }
+}    
